@@ -1,0 +1,10 @@
+### Informazioni personali
+Nome: Giulia Ferri
+Email: giulia.ferri@email.com
+Telefono: +39 333 5556677
+
+### Esperienza
+Giulia è una sviluppatrice web con esperienza nella creazione di siti internet, applicazioni web e landing page. Ha lavorato con frontend, backend e API.
+
+### Competenze
+HTML, CSS, JavaScript, React, Python, Flask, API REST, responsive design.

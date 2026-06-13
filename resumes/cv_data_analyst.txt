@@ -1,0 +1,10 @@
+### Informazioni personali
+Nome: Sara Conti
+Email: sara.conti@email.com
+Telefono: +39 333 8889911
+
+### Esperienza
+Sara lavora come data analyst e analizza dati aziendali per supportare decisioni operative e strategiche. Crea dashboard e report per il management.
+
+### Competenze
+Python, Pandas, SQL, Excel, Power BI, Tableau, analisi dati, dashboard, visualizzazione dati.
